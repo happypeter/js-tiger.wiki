@@ -30,7 +30,7 @@
 
 ### 第二天：H5 界面开发
 
-- Atom 编辑器
+- VSCode 编辑器
 - Github 托管代码
 - 使用 Github Pages 拥有自己的第一个网站
 - HTML+CSS
